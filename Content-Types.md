@@ -12,6 +12,10 @@
 
 ## Suggestions
 
+## Schemata
+
+## Meanings
+
 ## Journeys
 
 ## Quests
