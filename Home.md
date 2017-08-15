@@ -1,17 +1,20 @@
 # IOC Prototype
 
+## [Content Types](https://github.com/doodlegabe/ioc_prototype/wiki/Content-Types)
 
-## Happy Path
-1. Unboxing
-1. Sign Up and App installation
-1. Notebook binding
-1. Image Upload
-1. AI Recog and Tagging
-1. Semantic Suggestion
-1. Suggestion to Personal (Quest)
-1. Image Upload to complete Quest
-1. Explore by Tag
-1. Explored Item to Quest
+
+## Version 1
+
+* Users are able to upload images
+* Images are recognized via Watson making classifications
+* From classifications tags are created
+* From tags meanings are found from semantic db
+* From meanings suggestions are constructed
+* From suggestions users are able to take the suggestion as a completable action - a quest.
+
+
+
+
 
 
 
