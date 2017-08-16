@@ -91,7 +91,10 @@ SUGGESTION-[r:CAME_FROM_THIS_MEANING]->MEANING
 ```
 ### Sample
 ```
-
+{
+  "id": "c8dbcceb-c9c4-4805-8c5c-08a01f1a6f61",
+  "prompt": "Draw a portrait of Snoop Dogg"
+}
 ```
 
 ## Schemata
