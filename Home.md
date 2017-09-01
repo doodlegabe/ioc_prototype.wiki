@@ -12,6 +12,12 @@
 * From meanings suggestions are constructed
 * From suggestions users are able to take the suggestion as a completable action - a quest.
 
+## Version 1.1
+
+* Chat UI from Waton's conversation added.
+* Mock content for sell in and instructors added.
+* User attributes (excluding password) are editable. Avatar and bio added.
+
 
 
 
