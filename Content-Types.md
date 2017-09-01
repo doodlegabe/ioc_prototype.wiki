@@ -18,7 +18,9 @@ USER-[r:UPLOADED]->IMAGE
   "password": "a239aff6851c5f650ce87ed43587dffad3dd9f7fe1648dd9e0a36f31a67c619f",
   "api_key": "c3f1b466728556f00d05",
   "id": "1c848299-8488-4e11-93df-40bcc61ea306",
-  "email": "carrie@testuser.com"
+  "email": "carrie@testuser.com",
+  "bio": "This is all about me.",
+  "avatar": "http://res.cloudinary.com/hpvmvlpcu/image/upload/v1504269769/hfjiiz4fwwrywvmigzez.jpg"
 }
 ```
 
